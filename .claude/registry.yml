@@ -8,3 +8,7 @@ url: "https://raw.githubusercontent.com/tehlowkeywiz/email-signature/main/linked
 linear_project_id: null  # no Linear project yet
 repo_class: project
 merge_mode: normal
+
+# `risk_tier` / `risk_raises` — Phil's ruling 2026-12-04 (SYN-1922). Meanings:
+# tehlowkeywiz/dotclaude playbooks/risk-tiers.md.
+risk_tier: personal
